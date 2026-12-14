@@ -6,9 +6,9 @@ O **SEO Spider** é uma API pública, de código-aberto, que tem por finalidade 
 
 ## O que são links quebrados?
 
-Links quebrados são links disponibilizados ao usuário em um site que não funcionam de verdade, retornando erros como o **404 (página não encontrada)** e o **403 (acesso proibido)**.
+Links quebrados são links que são disponibilizados aos usuários de um site, porém que não funcionam, retornando erros como o **404 (página não encontrada)** e o **403 (acesso proibido)**.
 
-Estes links, além de causarem frustração nos usuários, diminuem o SEO Score da página, fazendo com que esta não apareça nos primeiros resultados de busca dos buscadores.
+Estes links, além de causarem frustração nos usuários, diminuem o SEO Score da página, impedindo que o site apareça nos primeiros resultados de motores de busca como o Google.
 
 ## Exemplos de erros retornados por links quebrados
 
