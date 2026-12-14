@@ -158,7 +158,7 @@ Caso haja links quebrados no site, o SEO Spider retornará uma lista com todos o
 * **Status** --> Status da resposta HTTP (ex.: Bad Request, Forbidden, Not Found, Internal Server Error, ...) 
 * **Fonte** --> Página onde o link quebrado foi encontrado
 
-***Exemplo de resposta***
+#### Exemplo de resposta
 ```json
 {
 	[
@@ -190,6 +190,9 @@ Caso haja links quebrados no site, o SEO Spider retornará uma lista com todos o
 	'error': 'Método inválido (use POST)'
 }
 ```
+
+## Códigos HTTP e Status
+
 
 ## Stacks
 * PHP
