@@ -148,7 +148,9 @@ public class Api{
 ```
 ## Respostas
 ### Código 200 (site sem links quebrados)
-
+```
+{}
+```
 
 ## Stacks
 * PHP
