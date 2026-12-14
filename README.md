@@ -211,3 +211,6 @@ Caso haja links quebrados no site, o SEO Spider retornará uma lista com todos o
 ## Stacks
 * PHP
 
+## Atenção!!!
+O SEO Spider respeita configurações de arquivos robots.txt e de metatags robots, rastreando e acessando apenas páginas permitidas pelo dono do site.
+
