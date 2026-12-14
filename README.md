@@ -184,14 +184,14 @@ Caso haja links quebrados no site, o SEO Spider retornará uma lista com todos o
 }
 ```
 
-## Código 405 (método inválido)
+### Código 405 (método inválido)
 ```json
 {
 	'error': 'Método inválido (use POST)'
 }
 ```
 
-## Códigos HTTP e Status
+### Códigos HTTP e Status
 
 
 ## Stacks
