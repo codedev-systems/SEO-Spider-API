@@ -12,8 +12,8 @@ Estes links, além de causarem frustração nos usuários, diminuem o SEO Score 
 
 ## Exemplos de erros retornados por links quebrados
 
-* **404 (página não encontrada)** — Indica que uma página/arquivo não existe no site.
-* **403 (acesso proibido)** — Indica que o acesso a uma determinada página não é permitido pelo servidor.
+* **404 (página não encontrada)** — Indica que uma página/recurso não existe no site.
+* **403 (acesso proibido)** — Indica que o acesso a uma determinada página não é permitido (logo, não tem motivo para esse link estar sendo disponibilizado).
 * **500 (erro interno no servidor)** — Indica que a página não está disponível devido a um erro interno no servidor. Muitas vezes é causado por erros no código do back-end do site/app web (erros no código PHP, por exemplo).
 
 ## O que é o SEO Score?
