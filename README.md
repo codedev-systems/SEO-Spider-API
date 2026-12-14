@@ -206,6 +206,7 @@ Caso haja links quebrados no site, o SEO Spider retornará uma lista com todos o
 * **503** --> Service Unavailable
 * **504** --> Gateway Timeout
 * **505** --> HTTP Version Not Supported
+* **N/A** --> Non-Existent Website
 
 ## Stacks
 * PHP
