@@ -158,6 +158,32 @@ Caso haja links quebrados no site, o SEO Spider retornará uma lista com todos o
 * **Status** --> Status da resposta HTTP (ex.: Bad Request, Forbidden, Not Found, Internal Server Error, ...) 
 * **Fonte** --> Página onde o link quebrado foi encontrado
 
+#### Exemplo de resposta ####
+```json
+{
+	[
+		{
+			'URL': 'https://siteteste.com/images',
+			'Code': 404,
+			'Status': 'Not Found',
+			'Source': 'https://siteteste.com/'
+		},
+		{
+			'URL': 'https://parceiro.com/',
+			'Code': 404,
+			'Status': 'Not Found',
+			'Source': 'https://siteteste.com/parceiros'
+		},
+		{
+			'URL': 'https://siteteste.com/admin',
+			'Code': 403,
+			'Status': 'Forbidden',
+			'Source': 'https://siteteste.com/produtos/listar-produtos'
+		}
+	]
+}
+```
+
 ## Código 405 (método inválido)
 ```json
 {
