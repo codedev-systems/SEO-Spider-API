@@ -146,6 +146,8 @@ public class Api{
     }
 }
 ```
+## Respostas
+### Tudo ok
 
 ## Stacks
 * PHP
