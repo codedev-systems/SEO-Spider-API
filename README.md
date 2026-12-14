@@ -146,6 +146,7 @@ public class Api{
     }
 }
 ```
+
 ## Respostas
 ### Código 200 (site sem links quebrados)
 Caso nada seja retornado, é porque não há a presença de nenhum link quebrado no site.
@@ -156,6 +157,13 @@ Caso haja links quebrados no site, o SEO Spider retornará uma lista com todos o
 * **Resposta HTTP** --> Resposta retornada pelo link (ex.: 400, 403, 404,  500, ...)
 * **Status** --> Status da resposta HTTP (ex.: Bad Request, Forbidden, Not Found, Internal Server Error, ...) 
 * **Fonte** --> Página onde o link quebrado foi encontrado
+
+## Código 405 (método inválido)
+```json
+{
+	'error': 'Método inválido (use POST)'
+}
+```
 
 ## Stacks
 * PHP
