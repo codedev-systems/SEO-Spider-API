@@ -148,9 +148,7 @@ public class Api{
 ```
 ## Respostas
 ### Código 200 (site sem links quebrados)
-```
-{}
-```
+Caso nada seja retornado, é porque não há a presença de nenhum link quebrado no site.
 
 ## Stacks
 * PHP
