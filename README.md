@@ -38,7 +38,7 @@ Um link quebrado é como se fosse um cartaz apontando para um produto que não e
 import requests
 
 response = requests.post(
-    'https://seo-spider.codedev-tech.com.br/link-checker/', # URL da API
+    'https://seo-spider.codedev-tech.com.br/v2/link-checker/', # URL da API
     headers={'Accept': 'application/json'}, # Cabeçalho
     json={
         'site': 'https://www.utorrent.com/' # site alvo
@@ -56,7 +56,7 @@ process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';
 
 async function getUrls(){
     const response = await fetch(
-        'https://seo-spider.codedev-tech.com.br/link-checker/',
+        'https://seo-spider.codedev-tech.com.br/v2/link-checker/',
         {
             method: 'POST',
             headers: {
@@ -85,7 +85,7 @@ getUrls();
 <?php
     $ch = curl_init();
 	curl_setopt_array($ch, [
-        CURLOPT_URL => 'https://seo-spider.codedev-tech.com.br/link-checker/',
+        CURLOPT_URL => 'https://seo-spider.codedev-tech.com.br/v2/link-checker/',
         CURLOPT_POST => true,
         CURLOPT_HTTPHEADER => [
             'Accept: application/json',
@@ -123,7 +123,7 @@ public class Api{
             HttpClient client = HttpClient.newHttpClient();
             HttpRequest request = HttpRequest.newBuilder()
                     .uri(URI.create(
-                            "https://seo-spider.codedev-tech.com.br/link-checker/"
+                            "https://seo-spider.codedev-tech.com.br/v2/link-checker/"
                     ))
                     .header("Accept", "application/json")
                     .header("Content-Type", "application/json")
